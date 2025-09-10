@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const controller = require("../../controller/user_controller");
+router.post("/getUserTableList", controller.getUserTableList);
+router.post("/getUserTableById", controller.getUserTableById);
+router.post("/createUserTable", controller.createUserTable);
+router.post("/editUserTable", controller.editUserTable);
+router.post("/deleteUserTable", controller.deleteUserTable);
+router.post("/UpdateSettings", controller.editUserTable);
+module.exports = router;
